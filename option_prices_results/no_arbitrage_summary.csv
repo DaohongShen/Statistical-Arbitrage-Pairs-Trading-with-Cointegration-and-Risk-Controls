@@ -1,0 +1,6 @@
+check,status,violations
+Decreasing in strike,PASS,0
+Convex in strike,PASS,0
+Lower price bound,PASS,0
+Upper price bound,PASS,0
+Increasing in maturity,PASS,0
